@@ -162,3 +162,123 @@ nav {
     text-decoration: none;
     margin-bottom: 5px;
 }
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    /* About Me */
+    .aboutme {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .selfimage-div {
+        margin-right: 0;
+    }
+
+    .selfimage-div img {
+        width: 280px;
+        max-width: 100%;
+    }
+
+    .selfdesc-div {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* About Me Sections */
+    .aboutme-section {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .aboutme-section .mini-section {
+        flex: 1 1 220px;
+    }
+
+    /* Education */
+    .education div {
+        width: calc(100% - 40px);
+        box-sizing: border-box;
+    }
+
+    /* Skills */
+    .skills > div {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0 15px;
+    }
+
+    /* Projects and Contact */
+    .projects, .contact {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .projects > div {
+        flex: 1 1 220px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+
+    /* Navigation */
+    .top-nav {
+        padding: 8px;
+    }
+
+    .bottom-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 5px;
+    }
+
+    .bottom-nav a {
+        font-size: 14px;
+    }
+
+    /* About Me */
+    .selfimage-div img {
+        width: 220px;
+    }
+
+    .selfdesc-div {
+        max-width: 100%;
+    }
+
+    /* Sections */
+    .aboutme-section, .projects, .contact {
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .aboutme-section .mini-section,
+    .projects > div {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Education */
+    .education {
+        padding: 15px 10px;
+    }
+
+    .education div {
+        width: 100%;
+    }
+
+    /* Skills */
+    .skills > div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills div div {
+        width: fit-content;
+        max-width: 100%;
+    }
+}
